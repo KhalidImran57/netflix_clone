@@ -1,0 +1,39 @@
+name: netflix_clone
+description: A simple Netflix clone in Flutter
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+#    - assets/images/logo.png
+#    - assets/images/GOT.png
+#    - assets/images/1.png
+#    - assets/images/2.png
+#    - assets/images/alladin.png
+#    - assets/images/dark.png
+#    - assets/images/dead.png
+#    - assets/images/extraction.png
+    -  assets/images/squid.png
+#    - assets/images/Lucifer.png
+#    - assets/images/profile.jpg
+#    - assets/images/rebel.png
+#    - assets/images/stranger.png
+#    - assets/images/wednesday.png
+#    - assets/images/money.png
+#    - assets/images/lupin.png
+
+
+
